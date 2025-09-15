@@ -1,0 +1,501 @@
+OrderID,Date,Product,Category,Region,Segment,Quantity,Price,DiscountRate,Sales
+26,2024-01-01,Termometer,Diagnostic Tools,Yogyakarta,Tenaga Medis,5,150000,0.0,750000
+282,2024-01-02,Otoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,4,750000,0.0,3000000
+44,2024-01-03,Tensimeter,Diagnostic Tools,Medan,Tenaga Medis,4,500000,0.0,2000000
+204,2024-01-03,Tensimeter,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,5,500000,0.0,2500000
+473,2024-01-05,Hammer Refleks,Neurology Tools,Semarang,Mahasiswa Kedokteran,4,100000,0.0,400000
+233,2024-01-08,Termometer,Diagnostic Tools,Bandung,Tenaga Medis,1,150000,0.0,150000
+61,2024-01-10,Hammer Refleks,Neurology Tools,Jakarta,Mahasiswa Kedokteran,5,100000,0.0,500000
+407,2024-01-16,Otoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,3,750000,0.0,2250000
+281,2024-01-17,Termometer,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,5,150000,0.0,750000
+393,2024-01-17,Hammer Refleks,Neurology Tools,Bandung,Mahasiswa Kedokteran,5,100000,0.050000000000000044,475000
+421,2024-01-18,Hammer Refleks,Neurology Tools,Yogyakarta,Tenaga Medis,1,100000,0.0,100000
+343,2024-01-18,Otoskop,Diagnostic Tools,Surabaya,Tenaga Medis,4,750000,0.0,3000000
+347,2024-01-20,Stetoskop,Diagnostic Tools,Medan,Tenaga Medis,2,250000,0.0,500000
+390,2024-01-24,Tensimeter,Diagnostic Tools,Surabaya,Tenaga Medis,1,500000,0.0,500000
+101,2024-01-28,Termometer,Diagnostic Tools,Jakarta,Tenaga Medis,5,150000,0.0,750000
+275,2024-01-29,Otoskop,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,2,750000,0.0,1500000
+321,2024-01-30,Termometer,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,1,150000,0.0,150000
+14,2024-02-02,Stetoskop,Diagnostic Tools,Makassar,Tenaga Medis,2,250000,0.0,500000
+490,2024-02-03,Tensimeter,Diagnostic Tools,Medan,Tenaga Medis,3,500000,0.0,1500000
+62,2024-02-06,Tensimeter,Diagnostic Tools,Makassar,Tenaga Medis,5,500000,0.0,2500000
+171,2024-02-06,Hammer Refleks,Neurology Tools,Yogyakarta,Mahasiswa Kedokteran,5,100000,0.0,500000
+289,2024-02-07,Stetoskop,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,4,250000,0.15000000000000002,850000
+151,2024-02-07,Hammer Refleks,Neurology Tools,Medan,Mahasiswa Kedokteran,5,100000,0.0,500000
+263,2024-02-08,Termometer,Diagnostic Tools,Semarang,Tenaga Medis,5,150000,0.0,750000
+365,2024-02-08,Tensimeter,Diagnostic Tools,Jakarta,Tenaga Medis,3,500000,0.0,1500000
+68,2024-02-09,Stetoskop,Diagnostic Tools,Makassar,Tenaga Medis,4,250000,0.0,1000000
+185,2024-02-10,Tensimeter,Diagnostic Tools,Surabaya,Tenaga Medis,1,500000,0.09999999999999998,450000
+405,2024-02-10,Termometer,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,5,150000,0.0,750000
+147,2024-02-11,Otoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,5,750000,0.0,3750000
+356,2024-02-13,Tensimeter,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,3,500000,0.0,1500000
+209,2024-02-14,Tensimeter,Diagnostic Tools,Semarang,Tenaga Medis,5,500000,0.0,2500000
+287,2024-02-15,Otoskop,Diagnostic Tools,Surabaya,Tenaga Medis,2,750000,0.0,1500000
+385,2024-02-16,Termometer,Diagnostic Tools,Medan,Tenaga Medis,1,150000,0.0,150000
+394,2024-02-19,Stetoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,4,250000,0.0,1000000
+229,2024-02-20,Tensimeter,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,2,500000,0.0,1000000
+87,2024-02-21,Termometer,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,4,150000,0.0,600000
+102,2024-02-21,Hammer Refleks,Neurology Tools,Surabaya,Tenaga Medis,2,100000,0.0,200000
+270,2024-02-23,Tensimeter,Diagnostic Tools,Semarang,Tenaga Medis,3,500000,0.0,1500000
+133,2024-02-24,Stetoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,5,250000,0.0,1250000
+38,2024-02-25,Hammer Refleks,Neurology Tools,Semarang,Mahasiswa Kedokteran,4,100000,0.050000000000000044,380000
+174,2024-02-27,Stetoskop,Diagnostic Tools,Surabaya,Tenaga Medis,3,250000,0.0,750000
+249,2024-02-28,Hammer Refleks,Neurology Tools,Surabaya,Tenaga Medis,1,100000,0.15000000000000002,85000
+46,2024-02-29,Otoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,2,750000,0.0,1500000
+374,2024-03-04,Otoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,2,750000,0.0,1500000
+96,2024-03-04,Hammer Refleks,Neurology Tools,Bandung,Tenaga Medis,4,100000,0.0,400000
+95,2024-03-06,Tensimeter,Diagnostic Tools,Medan,Tenaga Medis,2,500000,0.0,1000000
+20,2024-03-06,Hammer Refleks,Neurology Tools,Medan,Tenaga Medis,5,100000,0.0,500000
+308,2024-03-07,Otoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,3,750000,0.0,2250000
+256,2024-03-08,Stetoskop,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,3,250000,0.0,750000
+468,2024-03-09,Hammer Refleks,Neurology Tools,Surabaya,Mahasiswa Kedokteran,3,100000,0.0,300000
+217,2024-03-09,Tensimeter,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,4,500000,0.0,2000000
+34,2024-03-10,Stetoskop,Diagnostic Tools,Jakarta,Tenaga Medis,2,250000,0.15000000000000002,425000
+54,2024-03-11,Tensimeter,Diagnostic Tools,Bandung,Tenaga Medis,3,500000,0.0,1500000
+386,2024-03-11,Termometer,Diagnostic Tools,Medan,Mahasiswa Kedokteran,1,150000,0.0,150000
+48,2024-03-11,Stetoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,2,250000,0.0,500000
+140,2024-03-13,Otoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,4,750000,0.0,3000000
+142,2024-03-14,Otoskop,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,2,750000,0.0,1500000
+84,2024-03-15,Hammer Refleks,Neurology Tools,Medan,Tenaga Medis,5,100000,0.0,500000
+313,2024-03-16,Hammer Refleks,Neurology Tools,Bandung,Tenaga Medis,5,100000,0.0,500000
+53,2024-03-16,Termometer,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,1,150000,0.0,150000
+169,2024-03-17,Hammer Refleks,Neurology Tools,Medan,Tenaga Medis,2,100000,0.0,200000
+138,2024-03-17,Tensimeter,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,5,500000,0.0,2500000
+498,2024-03-18,Hammer Refleks,Neurology Tools,Semarang,Mahasiswa Kedokteran,4,100000,0.0,400000
+262,2024-03-20,Tensimeter,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,2,500000,0.0,1000000
+388,2024-03-23,Hammer Refleks,Neurology Tools,Semarang,Mahasiswa Kedokteran,4,100000,0.0,400000
+426,2024-03-23,Tensimeter,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,3,500000,0.0,1500000
+104,2024-03-24,Hammer Refleks,Neurology Tools,Medan,Mahasiswa Kedokteran,3,100000,0.0,300000
+378,2024-03-24,Tensimeter,Diagnostic Tools,Yogyakarta,Tenaga Medis,2,500000,0.0,1000000
+50,2024-03-24,Stetoskop,Diagnostic Tools,Medan,Tenaga Medis,5,250000,0.0,1250000
+438,2024-03-28,Termometer,Diagnostic Tools,Makassar,Tenaga Medis,4,150000,0.0,600000
+28,2024-03-28,Termometer,Diagnostic Tools,Semarang,Tenaga Medis,1,150000,0.0,150000
+283,2024-03-28,Hammer Refleks,Neurology Tools,Yogyakarta,Tenaga Medis,2,100000,0.050000000000000044,190000
+2,2024-03-30,Stetoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,5,250000,0.15000000000000002,1062500
+172,2024-04-02,Otoskop,Diagnostic Tools,Medan,Mahasiswa Kedokteran,2,750000,0.0,1500000
+6,2024-04-04,Otoskop,Diagnostic Tools,Medan,Mahasiswa Kedokteran,1,750000,0.0,750000
+82,2024-04-05,Termometer,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,3,150000,0.0,450000
+319,2024-04-05,Termometer,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,5,150000,0.0,750000
+42,2024-04-05,Termometer,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,1,150000,0.0,150000
+429,2024-04-07,Otoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,5,750000,0.0,3750000
+423,2024-04-08,Tensimeter,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,1,500000,0.0,500000
+37,2024-04-09,Tensimeter,Diagnostic Tools,Semarang,Tenaga Medis,1,500000,0.0,500000
+411,2024-04-10,Hammer Refleks,Neurology Tools,Makassar,Tenaga Medis,4,100000,0.0,400000
+197,2024-04-11,Tensimeter,Diagnostic Tools,Makassar,Tenaga Medis,4,500000,0.0,2000000
+199,2024-04-11,Tensimeter,Diagnostic Tools,Semarang,Tenaga Medis,3,500000,0.0,1500000
+474,2024-04-14,Stetoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,5,250000,0.0,1250000
+130,2024-04-15,Tensimeter,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,4,500000,0.0,2000000
+56,2024-04-16,Termometer,Diagnostic Tools,Bandung,Tenaga Medis,3,150000,0.0,450000
+465,2024-04-17,Stetoskop,Diagnostic Tools,Surabaya,Tenaga Medis,4,250000,0.0,1000000
+24,2024-04-18,Tensimeter,Diagnostic Tools,Makassar,Tenaga Medis,5,500000,0.0,2500000
+327,2024-04-18,Termometer,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,5,150000,0.0,750000
+449,2024-04-19,Tensimeter,Diagnostic Tools,Bandung,Tenaga Medis,4,500000,0.09999999999999998,1800000
+132,2024-04-26,Otoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,4,750000,0.0,3000000
+242,2024-04-26,Stetoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,5,250000,0.0,1250000
+157,2024-04-26,Stetoskop,Diagnostic Tools,Medan,Mahasiswa Kedokteran,2,250000,0.0,500000
+488,2024-04-26,Stetoskop,Diagnostic Tools,Surabaya,Tenaga Medis,5,250000,0.0,1250000
+475,2024-04-26,Tensimeter,Diagnostic Tools,Surabaya,Tenaga Medis,4,500000,0.0,2000000
+238,2024-04-27,Hammer Refleks,Neurology Tools,Medan,Mahasiswa Kedokteran,3,100000,0.0,300000
+195,2024-04-28,Otoskop,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,4,750000,0.0,3000000
+381,2024-04-29,Termometer,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,4,150000,0.0,600000
+479,2024-04-29,Tensimeter,Diagnostic Tools,Bandung,Tenaga Medis,3,500000,0.0,1500000
+491,2024-04-30,Stetoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,4,250000,0.0,1000000
+337,2024-05-01,Otoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,5,750000,0.0,3750000
+49,2024-05-02,Tensimeter,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,4,500000,0.0,2000000
+126,2024-05-02,Tensimeter,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,3,500000,0.0,1500000
+32,2024-05-03,Termometer,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,4,150000,0.15000000000000002,510000
+212,2024-05-09,Tensimeter,Diagnostic Tools,Surabaya,Tenaga Medis,1,500000,0.0,500000
+77,2024-05-10,Otoskop,Diagnostic Tools,Bandung,Tenaga Medis,5,750000,0.0,3750000
+63,2024-05-10,Tensimeter,Diagnostic Tools,Jakarta,Tenaga Medis,4,500000,0.0,2000000
+29,2024-05-11,Termometer,Diagnostic Tools,Semarang,Tenaga Medis,2,150000,0.0,300000
+235,2024-05-12,Hammer Refleks,Neurology Tools,Medan,Mahasiswa Kedokteran,2,100000,0.0,200000
+218,2024-05-13,Stetoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,3,250000,0.0,750000
+496,2024-05-15,Otoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,2,750000,0.0,1500000
+88,2024-05-16,Stetoskop,Diagnostic Tools,Makassar,Tenaga Medis,4,250000,0.0,1000000
+495,2024-05-18,Termometer,Diagnostic Tools,Makassar,Tenaga Medis,1,150000,0.0,150000
+160,2024-05-19,Termometer,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,5,150000,0.0,750000
+451,2024-05-19,Hammer Refleks,Neurology Tools,Surabaya,Tenaga Medis,5,100000,0.0,500000
+276,2024-05-20,Otoskop,Diagnostic Tools,Jakarta,Tenaga Medis,2,750000,0.0,1500000
+94,2024-05-21,Termometer,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,1,150000,0.0,150000
+457,2024-05-22,Hammer Refleks,Neurology Tools,Semarang,Tenaga Medis,4,100000,0.0,400000
+416,2024-05-23,Otoskop,Diagnostic Tools,Semarang,Tenaga Medis,2,750000,0.0,1500000
+371,2024-05-23,Stetoskop,Diagnostic Tools,Medan,Tenaga Medis,2,250000,0.0,500000
+482,2024-05-23,Hammer Refleks,Neurology Tools,Bandung,Tenaga Medis,3,100000,0.0,300000
+189,2024-05-24,Hammer Refleks,Neurology Tools,Makassar,Mahasiswa Kedokteran,1,100000,0.0,100000
+226,2024-05-25,Hammer Refleks,Neurology Tools,Semarang,Mahasiswa Kedokteran,1,100000,0.0,100000
+466,2024-05-25,Stetoskop,Diagnostic Tools,Surabaya,Tenaga Medis,1,250000,0.0,250000
+83,2024-05-30,Tensimeter,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,2,500000,0.0,1000000
+243,2024-05-31,Otoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,3,750000,0.0,2250000
+252,2024-06-03,Hammer Refleks,Neurology Tools,Jakarta,Tenaga Medis,5,100000,0.0,500000
+19,2024-06-05,Stetoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,1,250000,0.0,250000
+244,2024-06-05,Tensimeter,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,2,500000,0.0,1000000
+57,2024-06-08,Stetoskop,Diagnostic Tools,Surabaya,Tenaga Medis,5,250000,0.0,1250000
+156,2024-06-11,Termometer,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,2,150000,0.0,300000
+60,2024-06-14,Tensimeter,Diagnostic Tools,Semarang,Tenaga Medis,3,500000,0.0,1500000
+11,2024-06-15,Hammer Refleks,Neurology Tools,Surabaya,Tenaga Medis,3,100000,0.0,300000
+109,2024-06-16,Termometer,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,1,150000,0.0,150000
+461,2024-06-19,Tensimeter,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,3,500000,0.0,1500000
+173,2024-06-19,Stetoskop,Diagnostic Tools,Semarang,Tenaga Medis,4,250000,0.0,1000000
+81,2024-06-22,Termometer,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,4,150000,0.0,600000
+320,2024-06-24,Termometer,Diagnostic Tools,Semarang,Tenaga Medis,2,150000,0.0,300000
+12,2024-06-24,Otoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,1,750000,0.0,750000
+307,2024-06-25,Stetoskop,Diagnostic Tools,Semarang,Tenaga Medis,4,250000,0.0,1000000
+205,2024-06-27,Termometer,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,3,150000,0.0,450000
+398,2024-06-28,Termometer,Diagnostic Tools,Semarang,Tenaga Medis,5,150000,0.0,750000
+364,2024-06-29,Tensimeter,Diagnostic Tools,Jakarta,Tenaga Medis,4,500000,0.0,2000000
+66,2024-06-30,Tensimeter,Diagnostic Tools,Medan,Mahasiswa Kedokteran,2,500000,0.0,1000000
+389,2024-07-01,Otoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,1,750000,0.0,750000
+72,2024-07-01,Stetoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,3,250000,0.050000000000000044,712500
+224,2024-07-03,Otoskop,Diagnostic Tools,Surabaya,Tenaga Medis,1,750000,0.0,750000
+295,2024-07-03,Stetoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,4,250000,0.0,1000000
+148,2024-07-04,Hammer Refleks,Neurology Tools,Yogyakarta,Tenaga Medis,3,100000,0.0,300000
+225,2024-07-04,Otoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,1,750000,0.0,750000
+315,2024-07-05,Termometer,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,5,150000,0.0,750000
+40,2024-07-06,Tensimeter,Diagnostic Tools,Surabaya,Tenaga Medis,4,500000,0.0,2000000
+304,2024-07-09,Stetoskop,Diagnostic Tools,Medan,Tenaga Medis,1,250000,0.0,250000
+330,2024-07-13,Termometer,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,3,150000,0.0,450000
+25,2024-07-22,Termometer,Diagnostic Tools,Bandung,Tenaga Medis,5,150000,0.0,750000
+362,2024-07-23,Hammer Refleks,Neurology Tools,Makassar,Tenaga Medis,4,100000,0.0,400000
+353,2024-07-31,Otoskop,Diagnostic Tools,Semarang,Tenaga Medis,3,750000,0.0,2250000
+432,2024-07-31,Otoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,1,750000,0.0,750000
+64,2024-08-03,Stetoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,3,250000,0.0,750000
+322,2024-08-03,Termometer,Diagnostic Tools,Makassar,Tenaga Medis,3,150000,0.0,450000
+137,2024-08-04,Stetoskop,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,2,250000,0.0,500000
+201,2024-08-05,Hammer Refleks,Neurology Tools,Semarang,Mahasiswa Kedokteran,1,100000,0.09999999999999998,90000
+221,2024-08-05,Termometer,Diagnostic Tools,Bandung,Tenaga Medis,5,150000,0.0,750000
+43,2024-08-06,Hammer Refleks,Neurology Tools,Makassar,Tenaga Medis,4,100000,0.0,400000
+35,2024-08-07,Otoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,4,750000,0.0,3000000
+214,2024-08-08,Stetoskop,Diagnostic Tools,Medan,Tenaga Medis,5,250000,0.0,1250000
+278,2024-08-08,Stetoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,3,250000,0.0,750000
+395,2024-08-10,Tensimeter,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,5,500000,0.0,2500000
+406,2024-08-10,Termometer,Diagnostic Tools,Medan,Mahasiswa Kedokteran,5,150000,0.0,750000
+18,2024-08-12,Hammer Refleks,Neurology Tools,Bandung,Tenaga Medis,3,100000,0.0,300000
+4,2024-08-13,Termometer,Diagnostic Tools,Medan,Tenaga Medis,4,150000,0.0,600000
+193,2024-08-14,Termometer,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,3,150000,0.0,450000
+397,2024-08-14,Tensimeter,Diagnostic Tools,Medan,Tenaga Medis,5,500000,0.0,2500000
+376,2024-08-14,Otoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,3,750000,0.0,2250000
+105,2024-08-17,Stetoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,3,250000,0.0,750000
+401,2024-08-18,Hammer Refleks,Neurology Tools,Surabaya,Mahasiswa Kedokteran,2,100000,0.0,200000
+128,2024-08-20,Tensimeter,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,3,500000,0.0,1500000
+437,2024-08-21,Hammer Refleks,Neurology Tools,Surabaya,Tenaga Medis,4,100000,0.0,400000
+146,2024-08-22,Stetoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,1,250000,0.0,250000
+414,2024-08-23,Tensimeter,Diagnostic Tools,Medan,Mahasiswa Kedokteran,3,500000,0.0,1500000
+33,2024-08-23,Termometer,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,5,150000,0.050000000000000044,712500
+471,2024-08-25,Hammer Refleks,Neurology Tools,Makassar,Tenaga Medis,4,100000,0.0,400000
+177,2024-08-25,Termometer,Diagnostic Tools,Medan,Tenaga Medis,2,150000,0.0,300000
+10,2024-08-26,Otoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,1,750000,0.0,750000
+192,2024-08-27,Otoskop,Diagnostic Tools,Medan,Mahasiswa Kedokteran,1,750000,0.0,750000
+93,2024-08-28,Stetoskop,Diagnostic Tools,Surabaya,Tenaga Medis,3,250000,0.0,750000
+310,2024-08-30,Tensimeter,Diagnostic Tools,Makassar,Tenaga Medis,2,500000,0.050000000000000044,950000
+280,2024-09-01,Stetoskop,Diagnostic Tools,Medan,Tenaga Medis,1,250000,0.09999999999999998,225000
+51,2024-09-01,Tensimeter,Diagnostic Tools,Surabaya,Tenaga Medis,3,500000,0.0,1500000
+332,2024-09-03,Termometer,Diagnostic Tools,Bandung,Tenaga Medis,4,150000,0.09999999999999998,540000
+121,2024-09-04,Tensimeter,Diagnostic Tools,Semarang,Tenaga Medis,1,500000,0.0,500000
+359,2024-09-05,Termometer,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,2,150000,0.0,300000
+408,2024-09-05,Stetoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,4,250000,0.0,1000000
+159,2024-09-06,Hammer Refleks,Neurology Tools,Medan,Mahasiswa Kedokteran,4,100000,0.0,400000
+123,2024-09-06,Tensimeter,Diagnostic Tools,Surabaya,Tenaga Medis,4,500000,0.0,2000000
+328,2024-09-10,Otoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,4,750000,0.09999999999999998,2700000
+106,2024-09-10,Stetoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,1,250000,0.0,250000
+134,2024-09-11,Otoskop,Diagnostic Tools,Jakarta,Tenaga Medis,1,750000,0.0,750000
+329,2024-09-11,Termometer,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,4,150000,0.0,600000
+67,2024-09-11,Otoskop,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,4,750000,0.0,3000000
+39,2024-09-11,Otoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,1,750000,0.0,750000
+21,2024-09-14,Hammer Refleks,Neurology Tools,Yogyakarta,Mahasiswa Kedokteran,5,100000,0.0,500000
+448,2024-09-14,Stetoskop,Diagnostic Tools,Bandung,Tenaga Medis,3,250000,0.0,750000
+257,2024-09-15,Hammer Refleks,Neurology Tools,Semarang,Mahasiswa Kedokteran,3,100000,0.0,300000
+424,2024-09-15,Termometer,Diagnostic Tools,Makassar,Tenaga Medis,5,150000,0.0,750000
+291,2024-09-16,Termometer,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,4,150000,0.0,600000
+74,2024-09-17,Termometer,Diagnostic Tools,Jakarta,Tenaga Medis,2,150000,0.050000000000000044,285000
+108,2024-09-19,Tensimeter,Diagnostic Tools,Makassar,Tenaga Medis,4,500000,0.0,2000000
+91,2024-09-22,Hammer Refleks,Neurology Tools,Makassar,Mahasiswa Kedokteran,4,100000,0.0,400000
+305,2024-09-23,Stetoskop,Diagnostic Tools,Semarang,Tenaga Medis,3,250000,0.0,750000
+413,2024-09-24,Tensimeter,Diagnostic Tools,Yogyakarta,Tenaga Medis,1,500000,0.0,500000
+17,2024-09-26,Termometer,Diagnostic Tools,Semarang,Tenaga Medis,5,150000,0.0,750000
+58,2024-09-27,Otoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,2,750000,0.0,1500000
+7,2024-09-27,Otoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,5,750000,0.0,3750000
+334,2024-09-27,Hammer Refleks,Neurology Tools,Semarang,Tenaga Medis,2,100000,0.0,200000
+22,2024-09-30,Stetoskop,Diagnostic Tools,Makassar,Tenaga Medis,5,250000,0.0,1250000
+439,2024-10-01,Stetoskop,Diagnostic Tools,Bandung,Tenaga Medis,1,250000,0.0,250000
+446,2024-10-02,Tensimeter,Diagnostic Tools,Surabaya,Tenaga Medis,2,500000,0.0,1000000
+430,2024-10-04,Termometer,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,4,150000,0.0,600000
+144,2024-10-05,Otoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,4,750000,0.0,3000000
+358,2024-10-05,Otoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,5,750000,0.0,3750000
+292,2024-10-06,Stetoskop,Diagnostic Tools,Jakarta,Tenaga Medis,3,250000,0.0,750000
+354,2024-10-07,Otoskop,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,5,750000,0.0,3750000
+129,2024-10-07,Termometer,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,2,150000,0.0,300000
+1,2024-10-08,Stetoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,1,250000,0.0,250000
+298,2024-10-08,Termometer,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,4,150000,0.050000000000000044,570000
+120,2024-10-09,Otoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,3,750000,0.0,2250000
+392,2024-10-09,Otoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,2,750000,0.050000000000000044,1425000
+352,2024-10-12,Tensimeter,Diagnostic Tools,Yogyakarta,Tenaga Medis,2,500000,0.0,1000000
+117,2024-10-12,Tensimeter,Diagnostic Tools,Medan,Mahasiswa Kedokteran,1,500000,0.0,500000
+266,2024-10-18,Tensimeter,Diagnostic Tools,Makassar,Tenaga Medis,4,500000,0.0,2000000
+366,2024-10-18,Stetoskop,Diagnostic Tools,Medan,Tenaga Medis,3,250000,0.0,750000
+79,2024-10-20,Stetoskop,Diagnostic Tools,Bandung,Tenaga Medis,3,250000,0.0,750000
+155,2024-10-21,Termometer,Diagnostic Tools,Medan,Tenaga Medis,2,150000,0.0,300000
+178,2024-10-21,Stetoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,4,250000,0.09999999999999998,900000
+220,2024-10-21,Hammer Refleks,Neurology Tools,Yogyakarta,Tenaga Medis,1,100000,0.0,100000
+143,2024-10-22,Termometer,Diagnostic Tools,Medan,Mahasiswa Kedokteran,5,150000,0.0,750000
+234,2024-10-23,Tensimeter,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,3,500000,0.050000000000000044,1425000
+139,2024-10-25,Termometer,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,4,150000,0.0,600000
+456,2024-10-25,Tensimeter,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,4,500000,0.0,2000000
+158,2024-10-25,Tensimeter,Diagnostic Tools,Yogyakarta,Tenaga Medis,4,500000,0.0,2000000
+494,2024-10-26,Tensimeter,Diagnostic Tools,Surabaya,Tenaga Medis,3,500000,0.0,1500000
+486,2024-10-26,Stetoskop,Diagnostic Tools,Jakarta,Tenaga Medis,2,250000,0.0,500000
+213,2024-10-28,Termometer,Diagnostic Tools,Medan,Tenaga Medis,5,150000,0.0,750000
+188,2024-10-29,Otoskop,Diagnostic Tools,Semarang,Tenaga Medis,4,750000,0.0,3000000
+186,2024-10-29,Tensimeter,Diagnostic Tools,Surabaya,Tenaga Medis,1,500000,0.0,500000
+369,2024-10-29,Stetoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,3,250000,0.0,750000
+296,2024-10-29,Stetoskop,Diagnostic Tools,Surabaya,Tenaga Medis,3,250000,0.0,750000
+433,2024-11-02,Hammer Refleks,Neurology Tools,Bandung,Mahasiswa Kedokteran,1,100000,0.0,100000
+400,2024-11-03,Hammer Refleks,Neurology Tools,Medan,Mahasiswa Kedokteran,2,100000,0.0,200000
+111,2024-11-04,Tensimeter,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,1,500000,0.0,500000
+55,2024-11-05,Hammer Refleks,Neurology Tools,Yogyakarta,Mahasiswa Kedokteran,5,100000,0.0,500000
+69,2024-11-08,Hammer Refleks,Neurology Tools,Makassar,Mahasiswa Kedokteran,3,100000,0.0,300000
+125,2024-11-09,Hammer Refleks,Neurology Tools,Surabaya,Mahasiswa Kedokteran,3,100000,0.0,300000
+27,2024-11-10,Stetoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,3,250000,0.0,750000
+410,2024-11-11,Termometer,Diagnostic Tools,Surabaya,Tenaga Medis,3,150000,0.0,450000
+344,2024-11-11,Hammer Refleks,Neurology Tools,Makassar,Mahasiswa Kedokteran,5,100000,0.0,500000
+312,2024-11-12,Stetoskop,Diagnostic Tools,Medan,Tenaga Medis,1,250000,0.0,250000
+290,2024-11-13,Stetoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,3,250000,0.0,750000
+31,2024-11-15,Termometer,Diagnostic Tools,Medan,Tenaga Medis,2,150000,0.0,300000
+216,2024-11-16,Otoskop,Diagnostic Tools,Semarang,Tenaga Medis,4,750000,0.0,3000000
+237,2024-11-16,Hammer Refleks,Neurology Tools,Yogyakarta,Tenaga Medis,1,100000,0.0,100000
+452,2024-11-17,Tensimeter,Diagnostic Tools,Bandung,Tenaga Medis,4,500000,0.0,2000000
+73,2024-11-17,Hammer Refleks,Neurology Tools,Medan,Mahasiswa Kedokteran,3,100000,0.0,300000
+52,2024-11-19,Otoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,4,750000,0.050000000000000044,2850000
+440,2024-11-20,Tensimeter,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,4,500000,0.0,2000000
+89,2024-11-20,Termometer,Diagnostic Tools,Makassar,Tenaga Medis,5,150000,0.0,750000
+409,2024-11-25,Tensimeter,Diagnostic Tools,Makassar,Tenaga Medis,5,500000,0.0,2500000
+246,2024-11-26,Termometer,Diagnostic Tools,Makassar,Tenaga Medis,5,150000,0.0,750000
+228,2024-11-28,Otoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,3,750000,0.0,2250000
+341,2024-12-01,Termometer,Diagnostic Tools,Yogyakarta,Tenaga Medis,2,150000,0.0,300000
+170,2024-12-02,Hammer Refleks,Neurology Tools,Makassar,Tenaga Medis,1,100000,0.0,100000
+70,2024-12-02,Tensimeter,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,4,500000,0.0,2000000
+150,2024-12-03,Stetoskop,Diagnostic Tools,Medan,Tenaga Medis,2,250000,0.0,500000
+219,2024-12-03,Termometer,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,5,150000,0.0,750000
+403,2024-12-04,Otoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,2,750000,0.0,1500000
+434,2024-12-05,Hammer Refleks,Neurology Tools,Medan,Mahasiswa Kedokteran,5,100000,0.0,500000
+103,2024-12-11,Hammer Refleks,Neurology Tools,Makassar,Tenaga Medis,3,100000,0.0,300000
+241,2024-12-13,Hammer Refleks,Neurology Tools,Bandung,Tenaga Medis,3,100000,0.0,300000
+261,2024-12-15,Tensimeter,Diagnostic Tools,Makassar,Tenaga Medis,2,500000,0.0,1000000
+113,2024-12-15,Stetoskop,Diagnostic Tools,Jakarta,Tenaga Medis,5,250000,0.0,1250000
+469,2024-12-17,Stetoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,1,250000,0.0,250000
+231,2024-12-19,Termometer,Diagnostic Tools,Medan,Mahasiswa Kedokteran,1,150000,0.0,150000
+326,2024-12-19,Otoskop,Diagnostic Tools,Medan,Mahasiswa Kedokteran,3,750000,0.0,2250000
+286,2024-12-19,Otoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,1,750000,0.0,750000
+317,2024-12-20,Otoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,2,750000,0.0,1500000
+435,2024-12-20,Stetoskop,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,5,250000,0.0,1250000
+112,2024-12-21,Termometer,Diagnostic Tools,Yogyakarta,Tenaga Medis,1,150000,0.0,150000
+258,2024-12-24,Termometer,Diagnostic Tools,Surabaya,Tenaga Medis,2,150000,0.0,300000
+248,2024-12-26,Termometer,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,1,150000,0.0,150000
+184,2024-12-26,Tensimeter,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,5,500000,0.0,2500000
+500,2025-01-01,Stetoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,4,250000,0.0,1000000
+483,2025-01-02,Termometer,Diagnostic Tools,Jakarta,Tenaga Medis,1,150000,0.0,150000
+181,2025-01-02,Hammer Refleks,Neurology Tools,Yogyakarta,Tenaga Medis,5,100000,0.0,500000
+441,2025-01-03,Otoskop,Diagnostic Tools,Makassar,Tenaga Medis,4,750000,0.0,3000000
+309,2025-01-05,Tensimeter,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,2,500000,0.0,1000000
+208,2025-01-05,Hammer Refleks,Neurology Tools,Yogyakarta,Mahasiswa Kedokteran,4,100000,0.0,400000
+114,2025-01-05,Stetoskop,Diagnostic Tools,Semarang,Tenaga Medis,4,250000,0.0,1000000
+454,2025-01-08,Otoskop,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,4,750000,0.0,3000000
+187,2025-01-09,Tensimeter,Diagnostic Tools,Yogyakarta,Tenaga Medis,5,500000,0.0,2500000
+190,2025-01-09,Hammer Refleks,Neurology Tools,Jakarta,Tenaga Medis,5,100000,0.050000000000000044,475000
+338,2025-01-09,Otoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,5,750000,0.0,3750000
+191,2025-01-12,Stetoskop,Diagnostic Tools,Semarang,Tenaga Medis,4,250000,0.0,1000000
+198,2025-01-14,Otoskop,Diagnostic Tools,Bandung,Tenaga Medis,1,750000,0.0,750000
+412,2025-01-14,Otoskop,Diagnostic Tools,Surabaya,Tenaga Medis,2,750000,0.15000000000000002,1275000
+302,2025-01-15,Hammer Refleks,Neurology Tools,Medan,Mahasiswa Kedokteran,3,100000,0.0,300000
+274,2025-01-17,Hammer Refleks,Neurology Tools,Bandung,Tenaga Medis,5,100000,0.0,500000
+425,2025-01-17,Hammer Refleks,Neurology Tools,Medan,Tenaga Medis,1,100000,0.0,100000
+377,2025-01-17,Hammer Refleks,Neurology Tools,Medan,Tenaga Medis,5,100000,0.0,500000
+110,2025-01-19,Otoskop,Diagnostic Tools,Medan,Mahasiswa Kedokteran,5,750000,0.050000000000000044,3562500
+350,2025-01-20,Hammer Refleks,Neurology Tools,Surabaya,Mahasiswa Kedokteran,5,100000,0.0,500000
+264,2025-01-20,Termometer,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,2,150000,0.0,300000
+227,2025-01-20,Termometer,Diagnostic Tools,Medan,Tenaga Medis,2,150000,0.0,300000
+458,2025-01-21,Tensimeter,Diagnostic Tools,Jakarta,Tenaga Medis,4,500000,0.0,2000000
+8,2025-01-22,Termometer,Diagnostic Tools,Jakarta,Tenaga Medis,1,150000,0.0,150000
+118,2025-01-23,Termometer,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,5,150000,0.0,750000
+346,2025-01-24,Tensimeter,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,5,500000,0.050000000000000044,2375000
+450,2025-01-24,Otoskop,Diagnostic Tools,Makassar,Tenaga Medis,5,750000,0.0,3750000
+399,2025-01-25,Stetoskop,Diagnostic Tools,Makassar,Tenaga Medis,3,250000,0.0,750000
+176,2025-01-26,Stetoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,5,250000,0.0,1250000
+372,2025-01-27,Stetoskop,Diagnostic Tools,Bandung,Tenaga Medis,3,250000,0.0,750000
+301,2025-01-27,Otoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,3,750000,0.0,2250000
+165,2025-01-27,Tensimeter,Diagnostic Tools,Bandung,Tenaga Medis,5,500000,0.050000000000000044,2375000
+85,2025-01-28,Termometer,Diagnostic Tools,Medan,Tenaga Medis,2,150000,0.0,300000
+180,2025-01-28,Otoskop,Diagnostic Tools,Makassar,Tenaga Medis,2,750000,0.0,1500000
+166,2025-01-30,Hammer Refleks,Neurology Tools,Semarang,Mahasiswa Kedokteran,4,100000,0.0,400000
+293,2025-01-30,Hammer Refleks,Neurology Tools,Surabaya,Mahasiswa Kedokteran,4,100000,0.0,400000
+336,2025-01-30,Otoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,1,750000,0.0,750000
+285,2025-01-31,Hammer Refleks,Neurology Tools,Surabaya,Tenaga Medis,1,100000,0.0,100000
+476,2025-02-01,Otoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,5,750000,0.0,3750000
+355,2025-02-08,Termometer,Diagnostic Tools,Makassar,Tenaga Medis,4,150000,0.0,600000
+472,2025-02-09,Tensimeter,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,4,500000,0.0,2000000
+182,2025-02-09,Otoskop,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,1,750000,0.0,750000
+384,2025-02-09,Otoskop,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,1,750000,0.0,750000
+236,2025-02-10,Otoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,1,750000,0.0,750000
+436,2025-02-10,Stetoskop,Diagnostic Tools,Makassar,Tenaga Medis,3,250000,0.09999999999999998,675000
+200,2025-02-11,Otoskop,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,1,750000,0.0,750000
+303,2025-02-11,Termometer,Diagnostic Tools,Surabaya,Tenaga Medis,3,150000,0.0,450000
+335,2025-02-14,Otoskop,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,1,750000,0.0,750000
+459,2025-02-14,Hammer Refleks,Neurology Tools,Yogyakarta,Tenaga Medis,5,100000,0.0,500000
+152,2025-02-17,Otoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,1,750000,0.0,750000
+65,2025-02-20,Otoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,5,750000,0.0,3750000
+194,2025-02-22,Hammer Refleks,Neurology Tools,Jakarta,Mahasiswa Kedokteran,3,100000,0.15000000000000002,255000
+255,2025-02-22,Otoskop,Diagnostic Tools,Makassar,Tenaga Medis,4,750000,0.0,3000000
+348,2025-02-24,Hammer Refleks,Neurology Tools,Yogyakarta,Tenaga Medis,2,100000,0.0,200000
+418,2025-02-26,Stetoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,1,250000,0.15000000000000002,212500
+402,2025-02-26,Stetoskop,Diagnostic Tools,Medan,Mahasiswa Kedokteran,5,250000,0.0,1250000
+153,2025-02-27,Termometer,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,4,150000,0.0,600000
+360,2025-02-27,Stetoskop,Diagnostic Tools,Surabaya,Tenaga Medis,1,250000,0.0,250000
+444,2025-02-27,Stetoskop,Diagnostic Tools,Medan,Mahasiswa Kedokteran,3,250000,0.0,750000
+480,2025-03-04,Termometer,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,4,150000,0.0,600000
+269,2025-03-04,Termometer,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,5,150000,0.0,750000
+98,2025-03-05,Otoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,4,750000,0.0,3000000
+387,2025-03-06,Tensimeter,Diagnostic Tools,Surabaya,Tenaga Medis,2,500000,0.0,1000000
+207,2025-03-07,Stetoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,2,250000,0.0,500000
+5,2025-03-08,Stetoskop,Diagnostic Tools,Surabaya,Tenaga Medis,2,250000,0.0,500000
+279,2025-03-09,Termometer,Diagnostic Tools,Jakarta,Tenaga Medis,5,150000,0.0,750000
+260,2025-03-09,Termometer,Diagnostic Tools,Yogyakarta,Tenaga Medis,1,150000,0.09999999999999998,135000
+59,2025-03-09,Stetoskop,Diagnostic Tools,Makassar,Tenaga Medis,1,250000,0.09999999999999998,225000
+45,2025-03-09,Hammer Refleks,Neurology Tools,Semarang,Tenaga Medis,3,100000,0.0,300000
+179,2025-03-10,Termometer,Diagnostic Tools,Semarang,Tenaga Medis,3,150000,0.0,450000
+141,2025-03-11,Termometer,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,2,150000,0.0,300000
+86,2025-03-11,Stetoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,1,250000,0.0,250000
+124,2025-03-11,Termometer,Diagnostic Tools,Semarang,Tenaga Medis,3,150000,0.0,450000
+492,2025-03-14,Termometer,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,3,150000,0.0,450000
+223,2025-03-15,Termometer,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,2,150000,0.0,300000
+136,2025-03-15,Otoskop,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,5,750000,0.0,3750000
+462,2025-03-16,Hammer Refleks,Neurology Tools,Jakarta,Mahasiswa Kedokteran,3,100000,0.0,300000
+442,2025-03-17,Stetoskop,Diagnostic Tools,Medan,Tenaga Medis,2,250000,0.0,500000
+75,2025-03-17,Tensimeter,Diagnostic Tools,Jakarta,Tenaga Medis,3,500000,0.0,1500000
+145,2025-03-18,Termometer,Diagnostic Tools,Semarang,Tenaga Medis,1,150000,0.0,150000
+447,2025-03-21,Stetoskop,Diagnostic Tools,Surabaya,Tenaga Medis,2,250000,0.0,500000
+240,2025-03-22,Stetoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,2,250000,0.0,500000
+265,2025-03-24,Termometer,Diagnostic Tools,Jakarta,Tenaga Medis,2,150000,0.0,300000
+300,2025-03-24,Tensimeter,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,5,500000,0.050000000000000044,2375000
+131,2025-03-27,Hammer Refleks,Neurology Tools,Surabaya,Mahasiswa Kedokteran,4,100000,0.0,400000
+230,2025-03-28,Hammer Refleks,Neurology Tools,Medan,Tenaga Medis,4,100000,0.0,400000
+247,2025-03-28,Stetoskop,Diagnostic Tools,Semarang,Tenaga Medis,4,250000,0.0,1000000
+154,2025-03-28,Termometer,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,4,150000,0.0,600000
+485,2025-03-30,Hammer Refleks,Neurology Tools,Medan,Mahasiswa Kedokteran,4,100000,0.0,400000
+211,2025-03-30,Stetoskop,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,4,250000,0.0,1000000
+297,2025-03-30,Hammer Refleks,Neurology Tools,Surabaya,Tenaga Medis,2,100000,0.09999999999999998,180000
+272,2025-04-05,Tensimeter,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,3,500000,0.0,1500000
+273,2025-04-06,Stetoskop,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,2,250000,0.0,500000
+215,2025-04-09,Hammer Refleks,Neurology Tools,Medan,Tenaga Medis,3,100000,0.0,300000
+196,2025-04-09,Tensimeter,Diagnostic Tools,Surabaya,Tenaga Medis,4,500000,0.0,2000000
+23,2025-04-09,Hammer Refleks,Neurology Tools,Jakarta,Tenaga Medis,2,100000,0.0,200000
+324,2025-04-09,Hammer Refleks,Neurology Tools,Jakarta,Mahasiswa Kedokteran,3,100000,0.0,300000
+499,2025-04-10,Otoskop,Diagnostic Tools,Medan,Tenaga Medis,3,750000,0.0,2250000
+164,2025-04-11,Termometer,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,4,150000,0.0,600000
+383,2025-04-12,Termometer,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,4,150000,0.0,600000
+477,2025-04-13,Otoskop,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,3,750000,0.0,2250000
+487,2025-04-13,Otoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,2,750000,0.0,1500000
+368,2025-04-14,Otoskop,Diagnostic Tools,Semarang,Tenaga Medis,2,750000,0.0,1500000
+16,2025-04-14,Hammer Refleks,Neurology Tools,Bandung,Tenaga Medis,4,100000,0.0,400000
+239,2025-04-16,Tensimeter,Diagnostic Tools,Makassar,Tenaga Medis,5,500000,0.0,2500000
+268,2025-04-17,Termometer,Diagnostic Tools,Makassar,Tenaga Medis,4,150000,0.0,600000
+325,2025-04-20,Hammer Refleks,Neurology Tools,Bandung,Tenaga Medis,4,100000,0.0,400000
+116,2025-04-21,Termometer,Diagnostic Tools,Medan,Tenaga Medis,4,150000,0.0,600000
+80,2025-04-21,Termometer,Diagnostic Tools,Medan,Tenaga Medis,3,150000,0.0,450000
+311,2025-04-23,Termometer,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,3,150000,0.0,450000
+100,2025-04-23,Hammer Refleks,Neurology Tools,Bandung,Mahasiswa Kedokteran,2,100000,0.0,200000
+367,2025-04-24,Tensimeter,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,5,500000,0.0,2500000
+267,2025-04-25,Tensimeter,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,3,500000,0.0,1500000
+277,2025-04-25,Hammer Refleks,Neurology Tools,Medan,Mahasiswa Kedokteran,2,100000,0.0,200000
+333,2025-04-26,Hammer Refleks,Neurology Tools,Surabaya,Mahasiswa Kedokteran,5,100000,0.0,500000
+149,2025-04-26,Hammer Refleks,Neurology Tools,Surabaya,Tenaga Medis,1,100000,0.0,100000
+36,2025-04-29,Termometer,Diagnostic Tools,Bandung,Tenaga Medis,5,150000,0.0,750000
+107,2025-04-29,Tensimeter,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,2,500000,0.0,1000000
+288,2025-05-05,Tensimeter,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,4,500000,0.0,2000000
+210,2025-05-05,Stetoskop,Diagnostic Tools,Makassar,Tenaga Medis,1,250000,0.0,250000
+357,2025-05-05,Hammer Refleks,Neurology Tools,Bandung,Mahasiswa Kedokteran,3,100000,0.0,300000
+467,2025-05-09,Tensimeter,Diagnostic Tools,Surabaya,Tenaga Medis,5,500000,0.0,2500000
+163,2025-05-10,Hammer Refleks,Neurology Tools,Surabaya,Tenaga Medis,5,100000,0.0,500000
+92,2025-05-11,Otoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,5,750000,0.0,3750000
+99,2025-05-12,Otoskop,Diagnostic Tools,Jakarta,Tenaga Medis,4,750000,0.0,3000000
+481,2025-05-13,Hammer Refleks,Neurology Tools,Semarang,Mahasiswa Kedokteran,2,100000,0.0,200000
+420,2025-05-14,Termometer,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,4,150000,0.0,600000
+119,2025-05-14,Otoskop,Diagnostic Tools,Bandung,Tenaga Medis,2,750000,0.0,1500000
+415,2025-05-15,Otoskop,Diagnostic Tools,Semarang,Tenaga Medis,3,750000,0.0,2250000
+497,2025-05-16,Tensimeter,Diagnostic Tools,Bandung,Tenaga Medis,4,500000,0.0,2000000
+306,2025-05-17,Termometer,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,3,150000,0.0,450000
+122,2025-05-17,Tensimeter,Diagnostic Tools,Medan,Mahasiswa Kedokteran,4,500000,0.0,2000000
+183,2025-05-23,Stetoskop,Diagnostic Tools,Makassar,Tenaga Medis,5,250000,0.0,1250000
+331,2025-05-25,Termometer,Diagnostic Tools,Surabaya,Tenaga Medis,4,150000,0.09999999999999998,540000
+428,2025-05-26,Tensimeter,Diagnostic Tools,Makassar,Tenaga Medis,1,500000,0.0,500000
+339,2025-05-27,Termometer,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,4,150000,0.050000000000000044,570000
+422,2025-05-29,Otoskop,Diagnostic Tools,Makassar,Tenaga Medis,1,750000,0.0,750000
+167,2025-05-29,Stetoskop,Diagnostic Tools,Yogyakarta,Tenaga Medis,2,250000,0.0,500000
+375,2025-05-29,Tensimeter,Diagnostic Tools,Semarang,Tenaga Medis,4,500000,0.0,2000000
+253,2025-05-31,Otoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,1,750000,0.050000000000000044,712500
+419,2025-06-01,Stetoskop,Diagnostic Tools,Medan,Tenaga Medis,2,250000,0.050000000000000044,475000
+484,2025-06-01,Hammer Refleks,Neurology Tools,Semarang,Tenaga Medis,5,100000,0.0,500000
+3,2025-06-01,Tensimeter,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,2,500000,0.0,1000000
+284,2025-06-03,Termometer,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,5,150000,0.0,750000
+161,2025-06-03,Hammer Refleks,Neurology Tools,Surabaya,Mahasiswa Kedokteran,3,100000,0.0,300000
+250,2025-06-03,Termometer,Diagnostic Tools,Medan,Tenaga Medis,5,150000,0.0,750000
+76,2025-06-03,Stetoskop,Diagnostic Tools,Surabaya,Tenaga Medis,3,250000,0.0,750000
+71,2025-06-05,Otoskop,Diagnostic Tools,Medan,Tenaga Medis,3,750000,0.0,2250000
+382,2025-06-06,Hammer Refleks,Neurology Tools,Medan,Mahasiswa Kedokteran,1,100000,0.0,100000
+299,2025-06-09,Hammer Refleks,Neurology Tools,Makassar,Mahasiswa Kedokteran,3,100000,0.0,300000
+370,2025-06-11,Hammer Refleks,Neurology Tools,Surabaya,Mahasiswa Kedokteran,4,100000,0.0,400000
+271,2025-06-12,Termometer,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,1,150000,0.0,150000
+470,2025-06-12,Tensimeter,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,2,500000,0.0,1000000
+314,2025-06-13,Hammer Refleks,Neurology Tools,Surabaya,Mahasiswa Kedokteran,4,100000,0.0,400000
+316,2025-06-14,Stetoskop,Diagnostic Tools,Bandung,Tenaga Medis,1,250000,0.0,250000
+463,2025-06-15,Tensimeter,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,5,500000,0.0,2500000
+294,2025-06-15,Hammer Refleks,Neurology Tools,Surabaya,Mahasiswa Kedokteran,3,100000,0.0,300000
+349,2025-06-15,Stetoskop,Diagnostic Tools,Bandung,Tenaga Medis,2,250000,0.0,500000
+340,2025-06-15,Otoskop,Diagnostic Tools,Medan,Mahasiswa Kedokteran,4,750000,0.0,3000000
+115,2025-06-18,Hammer Refleks,Neurology Tools,Semarang,Tenaga Medis,2,100000,0.0,200000
+135,2025-06-19,Termometer,Diagnostic Tools,Medan,Tenaga Medis,2,150000,0.0,300000
+417,2025-06-20,Termometer,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,1,150000,0.0,150000
+254,2025-06-20,Hammer Refleks,Neurology Tools,Yogyakarta,Mahasiswa Kedokteran,4,100000,0.0,400000
+168,2025-06-22,Hammer Refleks,Neurology Tools,Medan,Mahasiswa Kedokteran,1,100000,0.0,100000
+232,2025-06-23,Termometer,Diagnostic Tools,Semarang,Tenaga Medis,4,150000,0.09999999999999998,540000
+30,2025-06-24,Tensimeter,Diagnostic Tools,Makassar,Tenaga Medis,3,500000,0.0,1500000
+175,2025-06-27,Tensimeter,Diagnostic Tools,Medan,Mahasiswa Kedokteran,2,500000,0.0,1000000
+391,2025-06-28,Termometer,Diagnostic Tools,Medan,Mahasiswa Kedokteran,4,150000,0.0,600000
+404,2025-07-02,Otoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,1,750000,0.09999999999999998,675000
+323,2025-07-12,Stetoskop,Diagnostic Tools,Surabaya,Tenaga Medis,4,250000,0.0,1000000
+351,2025-07-13,Termometer,Diagnostic Tools,Surabaya,Tenaga Medis,3,150000,0.0,450000
+489,2025-07-13,Stetoskop,Diagnostic Tools,Bandung,Tenaga Medis,4,250000,0.0,1000000
+90,2025-07-15,Termometer,Diagnostic Tools,Medan,Mahasiswa Kedokteran,4,150000,0.0,600000
+361,2025-07-17,Tensimeter,Diagnostic Tools,Bandung,Tenaga Medis,1,500000,0.0,500000
+41,2025-07-17,Stetoskop,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,4,250000,0.0,1000000
+455,2025-07-17,Termometer,Diagnostic Tools,Jakarta,Tenaga Medis,2,150000,0.0,300000
+318,2025-07-18,Otoskop,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,2,750000,0.0,1500000
+427,2025-07-19,Hammer Refleks,Neurology Tools,Medan,Mahasiswa Kedokteran,4,100000,0.0,400000
+443,2025-07-21,Stetoskop,Diagnostic Tools,Jakarta,Tenaga Medis,3,250000,0.0,750000
+222,2025-07-23,Stetoskop,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,3,250000,0.0,750000
+13,2025-07-24,Hammer Refleks,Neurology Tools,Bandung,Tenaga Medis,3,100000,0.0,300000
+259,2025-07-26,Stetoskop,Diagnostic Tools,Medan,Tenaga Medis,3,250000,0.0,750000
+431,2025-07-31,Otoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,5,750000,0.0,3750000
+379,2025-07-31,Otoskop,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,1,750000,0.0,750000
+245,2025-07-31,Hammer Refleks,Neurology Tools,Makassar,Tenaga Medis,4,100000,0.0,400000
+202,2025-08-01,Tensimeter,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,2,500000,0.0,1000000
+15,2025-08-03,Stetoskop,Diagnostic Tools,Semarang,Tenaga Medis,2,250000,0.0,500000
+78,2025-08-05,Hammer Refleks,Neurology Tools,Surabaya,Tenaga Medis,2,100000,0.0,200000
+493,2025-08-06,Tensimeter,Diagnostic Tools,Surabaya,Tenaga Medis,1,500000,0.0,500000
+445,2025-08-08,Termometer,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,2,150000,0.0,300000
+251,2025-08-08,Stetoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,4,250000,0.0,1000000
+380,2025-08-09,Termometer,Diagnostic Tools,Yogyakarta,Mahasiswa Kedokteran,2,150000,0.0,300000
+363,2025-08-10,Stetoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,1,250000,0.0,250000
+396,2025-08-12,Otoskop,Diagnostic Tools,Surabaya,Tenaga Medis,2,750000,0.0,1500000
+453,2025-08-12,Otoskop,Diagnostic Tools,Makassar,Mahasiswa Kedokteran,4,750000,0.0,3000000
+97,2025-08-12,Termometer,Diagnostic Tools,Medan,Tenaga Medis,1,150000,0.09999999999999998,135000
+9,2025-08-14,Termometer,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,3,150000,0.15000000000000002,382500
+345,2025-08-14,Otoskop,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,5,750000,0.0,3750000
+162,2025-08-16,Otoskop,Diagnostic Tools,Semarang,Tenaga Medis,5,750000,0.0,3750000
+373,2025-08-19,Otoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,3,750000,0.0,2250000
+47,2025-08-21,Stetoskop,Diagnostic Tools,Medan,Mahasiswa Kedokteran,1,250000,0.050000000000000044,237500
+203,2025-08-23,Termometer,Diagnostic Tools,Bandung,Mahasiswa Kedokteran,2,150000,0.0,300000
+206,2025-08-25,Otoskop,Diagnostic Tools,Surabaya,Mahasiswa Kedokteran,2,750000,0.0,1500000
+464,2025-08-25,Hammer Refleks,Neurology Tools,Semarang,Mahasiswa Kedokteran,4,100000,0.0,400000
+127,2025-08-26,Hammer Refleks,Neurology Tools,Makassar,Tenaga Medis,3,100000,0.0,300000
+478,2025-08-27,Otoskop,Diagnostic Tools,Jakarta,Mahasiswa Kedokteran,5,750000,0.0,3750000
+342,2025-08-30,Termometer,Diagnostic Tools,Surabaya,Tenaga Medis,3,150000,0.0,450000
+460,2025-08-31,Otoskop,Diagnostic Tools,Semarang,Mahasiswa Kedokteran,5,750000,0.0,3750000
